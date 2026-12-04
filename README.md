@@ -48,11 +48,11 @@ Then load this repository as a Skill in your agent and ask:
 
 **Anhui population heatmap** — 13,876 OSM settlements, kernel density, quantile 5-class discrete ramp, map + sidebar A3 layout.
 
-![Anhui population heatmap](assets/demo/anhui-population-heatmap.png)
+![Anhui population heatmap](assets/demo/showcase-heatmap.png)
 
 **Hangzhou terrain map** — AWS DEM, hillshade blend, 200 m contours with labels, 8-class hypsometric palette.
 
-![Hangzhou terrain map](assets/demo/hangzhou-terrain.png)
+![Hangzhou terrain map](assets/demo/showcase-terrain.png)
 
 ## What's inside
 

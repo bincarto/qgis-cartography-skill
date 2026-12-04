@@ -48,11 +48,11 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 **安徽省人口聚集热力图** —— 13,876 个 OSM 聚落点、核密度、分位数五级离散色阶、左图右栏 A3 版面。
 
-![安徽省人口聚集热力图](assets/demo/anhui-population-heatmap.png)
+![安徽省人口聚集热力图](assets/demo/showcase-heatmap.png)
 
 **杭州市地形图** —— AWS DEM、山影混合、200 米等高线注记、8 档地貌配色。
 
-![杭州市地形图](assets/demo/hangzhou-terrain.png)
+![杭州市地形图](assets/demo/showcase-terrain.png)
 
 ## 仓库内容
 
