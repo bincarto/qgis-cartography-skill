@@ -13,7 +13,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4.svg)](https://github.com/bincarto/qgis-cartography-skill/pulls)
 [![Stars](https://img.shields.io/github/stars/bincarto/qgis-cartography-skill?style=social)](https://github.com/bincarto/qgis-cartography-skill/stargazers)
 
-![演示](assets/demo/demo.gif)
+![门面图](assets/demo/hero.png)
 
 ---
 
