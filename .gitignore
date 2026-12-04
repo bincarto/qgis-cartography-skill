@@ -10,4 +10,5 @@ __pycache__/
 coverage/
 .venv/
 !assets/**/*.png
+!assets/**/*.gif
 !assets/**/*.jpg
