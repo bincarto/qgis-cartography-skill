@@ -7,7 +7,7 @@ Only the latest commit on `main` is supported.
 ## Reporting a vulnerability
 
 Please **do not** open a public issue for security problems.
-Use GitHub's private vulnerability reporting: **Security → Report a vulnerability** on this repository, or contact the maintainer via GitHub (@1978620666h-a11y).
+Use GitHub's private vulnerability reporting: **Security → Report a vulnerability** on this repository, or contact the maintainer via GitHub (@bincarto).
 
 We aim to acknowledge within 7 days.
 
