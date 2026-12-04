@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.qgz
+*.pdf
+*.png
+*.tif
+*.json
+!docs/*.json
+coverage/
+.venv/
