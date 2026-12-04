@@ -9,3 +9,5 @@ __pycache__/
 !docs/*.json
 coverage/
 .venv/
+!assets/**/*.png
+!assets/**/*.jpg
