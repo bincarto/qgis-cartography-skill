@@ -13,7 +13,7 @@ An [Agent Skill](https://www.anthropic.com/news/skills) + battle-tested PyQGIS p
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4.svg)](https://github.com/bincarto/qgis-cartography-skill/pulls)
 [![Stars](https://img.shields.io/github/stars/bincarto/qgis-cartography-skill?style=social)](https://github.com/bincarto/qgis-cartography-skill/stargazers)
 
-![demo](assets/demo/demo.gif)
+![hero](assets/demo/hero.png)
 
 ---
 
